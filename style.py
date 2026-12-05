@@ -353,7 +353,7 @@ def apply_calculation_background():
 def show_navigation(current_page):
 
     pages = [
-        ("Accueil", "app.py"),
+        ("Accueil", "accueil.py"),
         ("Compte courant", "pages/1_Compte_Courant.py"),
         ("Compte d'épargne", "pages/2_Compte_Epargne.py"),
         ("Intérêts simples", "pages/3_Interets_Simples.py"),
