@@ -37,7 +37,7 @@ with col1:
         key="btn_interets_simples",
         use_container_width=True
     ):
-        st.switch_page("pages/3_Interets_Simples.py")
+        st.switch_page("pages/1_Interets_Simples.py")
 
 with col2:
     if st.button(
@@ -45,7 +45,7 @@ with col2:
         key="btn_interets_composes",
         use_container_width=True
     ):
-        st.switch_page("pages/4_Interets_Composes.py")
+        st.switch_page("pages/2_Interets_Composes.py")
 
 # Deuxième ligne
 col3, col4 = st.columns(2, gap="small")
@@ -56,7 +56,7 @@ with col3:
         key="btn_compte_courant",
         use_container_width=True
     ):
-        st.switch_page("pages/1_Compte_Courant.py")
+        st.switch_page("pages/4_Compte_Courant.py")
 
 with col4:
     if st.button(
@@ -64,4 +64,4 @@ with col4:
         key="btn_compte_epargne",
         use_container_width=True
     ):
-        st.switch_page("pages/2_Compte_Epargne.py")
+        st.switch_page("pages/3_Compte_Epargne.py")
